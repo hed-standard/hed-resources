@@ -33,15 +33,6 @@ const REDIRECT_CONFIG = {
     },
     */
     
-    // The HED VS Code extension page became the hed-lsp documentation (submodule)
-    "HedVsCode.html": {
-        newUrl: "https://www.hedtags.org/hed-resources/hed-lsp/index.html",
-        anchorMap: {
-            "#hed-lsp": "",
-            "#documentation-index": ""
-        }
-    },
-
     // HED Online Tools documentation moved to hedtags.org/hed-web
     // All anchors redirect to the base URL (no fragments)
     "HedOnlineTools.html": {

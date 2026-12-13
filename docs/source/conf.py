@@ -36,7 +36,6 @@ submodule_docs = {
     "table-remodeler": submodules_base / "table-remodeler" / "docs",
     "hed-vis": submodules_base / "hed-vis" / "docs",
     "hed-mcp": submodules_base / "hed-mcp",
-    "hed-lsp": submodules_base / "hed-lsp" / "docs",
     "hed-javascript": submodules_base / "hed-javascript",
     "hed-matlab": submodules_base / "hed-matlab" / "docs",
     "ndx-hed": submodules_base / "ndx-hed" / "docs" / "source",
@@ -277,7 +276,6 @@ html_extra_path = [
     "HedMatlabTools.html",
     "HedOnlineTools.html",
     "HedSchemaDevelopersGuide.html",
-    "HedVsCode.html",
 ]
 
 # -- Intersphinx configuration -----------------------------------------------

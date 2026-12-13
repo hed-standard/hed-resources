@@ -99,19 +99,6 @@ def copy_submodule_docs():
             "files": ["README.md", "EXAMPLES.md", "API.md"],
             "index_template": "hed-mcp-index.rst",
         },
-        "hed-lsp": {
-            "source": submodules_dir / "hed-lsp" / "docs",
-            "dest": source_dir / "hed-lsp",
-            "files": [
-                "installation.md",
-                "quickstart.md",
-                "user_guide.md",
-                "engines_and_semantic_search.md",
-                "troubleshooting.md",
-                "tools.md",
-            ],
-            "index_template": "hed-lsp-index.rst",
-        },
         "hed-javascript": {
             "source": submodules_dir / "hed-javascript",
             "dest": source_dir / "hed-javascript",

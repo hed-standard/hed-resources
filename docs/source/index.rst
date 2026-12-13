@@ -89,7 +89,7 @@ You can also explore the `Python HEDTools <https://www.hedtags.org/hed-python>`_
    HED MCP server <hed-mcp/index>
    HED visualization tools <hed-vis/index>
    CTagger <CTagger/index>
-   HED VSCode extension <HedVsCode.md>
+   HED VS Code extension <hed-lsp/index>
 
 
 .. toctree::

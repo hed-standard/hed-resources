@@ -37,3 +37,6 @@
 [submodule "submodules/hed-task"]
 	path = submodules/hed-task
 	url = https://github.com/hed-standard/hed-task.git
+[submodule "submodules/hed-lsp"]
+	path = submodules/hed-lsp
+	url = https://github.com/hed-standard/hed-lsp.git

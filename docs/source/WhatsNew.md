@@ -2,6 +2,11 @@
 
 # What's new?
 
+**Dec 12, 2026**: **HED VS Code extension 0.5.4 released**
+
+> HED Annotation Tools for VS Code: validation, autocomplete with semantic search, Quick Fixes, and hover.\
+> New {doc}`documentation <hed-lsp/index>`, including a guide to the remote and local engines.
+
 **Feb 1, 2026**: **HED discussions**
 
 > Organization-wide [HED discussions](https://github.com/orgs/hed-standard/discussions).

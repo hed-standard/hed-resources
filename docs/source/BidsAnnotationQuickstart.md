@@ -164,6 +164,37 @@ The `stim_file` column has been annotated as a value column rather a categorical
 
 The standardized HED vocabulary allows tools to search for events with common tags across datasets.
 
+````{admonition} Adding HED to a column that already has term identifiers
+---
+class: tip
+---
+In a different experiment, suppose the `cue_modality` column contains `sound` or `light`. The [BIDS tabular file conventions](https://bids-specification.readthedocs.io/en/stable/common-principles.html#tabular-files) allow a level to have a `Description` and a `TermURL`. Keep these fields under `Levels` and use the same event file values as keys in the sibling `HED` dictionary.
+
+```json
+{
+    "cue_modality": {
+        "Description": "How the cue was presented.",
+        "Levels": {
+            "sound": {
+                "Description": "Auditory cue",
+                "TermURL": "https://w3id.org/sstim/vocab#modalityAuditory"
+            },
+            "light": {
+                "Description": "Visual cue",
+                "TermURL": "https://w3id.org/sstim/vocab#modalityVisual"
+            }
+        },
+        "HED": {
+            "sound": "Sensory-event, Experimental-stimulus, Auditory-presentation",
+            "light": "Sensory-event, Experimental-stimulus, Visual-presentation"
+        }
+    }
+}
+```
+
+For a row with `cue_modality` set to `sound`, this column contributes *Sensory-event, Experimental-stimulus, Auditory-presentation*. The SSTIM identifier stays in the sidecar metadata. It is not a HED tag.
+````
+
 We recommend that when at all possible, you place your HED annotations in a single JSON sidecar file located in the root directory of your BIDS dataset.
 
 **Do not use the `HED` column in the individual `events.tsv`** unless you really need to annotate events individually, because individual event annotation is a lot more work and harder to maintain.
